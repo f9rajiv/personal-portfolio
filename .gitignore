@@ -1,0 +1,4 @@
+.DS_Store
+# Original full-size photos (50 MB). The optimised copies in img/gallery/ are committed.
+/gallery/
+/tools/
